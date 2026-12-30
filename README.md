@@ -4,7 +4,8 @@ A browser typing game. Meteors carrying words fall towards a city. Type each wor
 
 **[Play it here](https://affan-bhutta.github.io/typing-battle/)**
 
-![Game screenshot](screenshot.png)
+<img width="1917" height="847" alt="image" src="https://github.com/user-attachments/assets/9deccc80-4ddd-40ab-933d-90d5cb64e51c" />
+
 
 ## How to play
 
